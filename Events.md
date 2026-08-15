@@ -120,8 +120,9 @@ KeyBindExtendedEvents.categories(event => {
 #### List\<String\> getCategoriesInOrder();
 ```
 KeyBindExtendedEvents.categories(event => {
-    // Logs a List<String> of all sorted categories in the order they will be sorted in!
+    // Returns a List<String> of all sorted categories in the order they will be sorted in!
     event.getCategoriesInOrder().forEach(category => {
+        // Logs the Category.
         console.log('Categories in Order: ' + category);
     });
 });
