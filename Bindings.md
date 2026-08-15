@@ -32,7 +32,7 @@ KeyBindExtendedEvents.modification(event => {
 });
 ```
 
-#### List<KeyMapping> getKeyMappings();
+#### List\<KeyMapping\> getKeyMappings();
 ```
 KeyBindExtendedEvents.modification(event => {
     // Returns a List<KeyMapping> of all KeyMappings!
@@ -43,7 +43,7 @@ KeyBindExtendedEvents.modification(event => {
 });
 ```
 
-#### List<KeyMapping> getAvailableKeyMappings();
+#### List\<KeyMapping\> getAvailableKeyMappings();
 ```
 KeyBindExtendedEvents.modification(event => {
     // Returns a List<KeyMapping> of all Available KeyMappings in Controls!
@@ -62,7 +62,7 @@ KeyBindExtendedEvents.categories(event => {
 });
 ```
 
-#### List<String> getKeyMappingNames();
+#### List\<String\> getKeyMappingNames();
 ```
 KeyBindExtendedEvents.modification(event => {
     // Returns a List<String> of all KeyMapping Names!
@@ -73,7 +73,7 @@ KeyBindExtendedEvents.modification(event => {
 });
 ```
 
-#### List<String> getKeyMappingCategories();
+#### List\<String\> getKeyMappingCategories();
 ```
 KeyBindExtendedEvents.modification(event => {
     // Returns a List<String> of all KeyMapping categories!
@@ -84,7 +84,7 @@ KeyBindExtendedEvents.modification(event => {
 });
 ```
 
-#### Map<String, Integer> getKeys();
+#### Map\<String, Integer\> getKeys();
 ```
 KeyBindExtendedEvents.modification(event => {
     // Returns a Map of Key Names to KeyCodes!
@@ -95,7 +95,7 @@ KeyBindExtendedEvents.modification(event => {
 });
 ```
 
-#### List<String> getKeyNames();
+#### List\<String\> getKeyNames();
 ```
 KeyBindExtendedEvents.modification(event => {
     // Returns a List<String> of all Key Names!
@@ -106,7 +106,7 @@ KeyBindExtendedEvents.modification(event => {
 });
 ```
 
-#### List<String> getKeyModifiers();
+#### List\<String\> getKeyModifiers();
 ```
 KeyBindExtendedEvents.modification(event => {
     // Returns a List<String> of all Key Modifiers!
