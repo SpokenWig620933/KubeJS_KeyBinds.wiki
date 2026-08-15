@@ -18,9 +18,9 @@ Used to modify KeyBinds!
 - [setDefaultKeyWithModifier(String name, String key, String modifier)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#void-setdefaultkeywithmodifierstring-name-string-key-string-modifier)
 - [setKey(String name, String key)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#void-setkeystring-name-string-key)
 - [setKeyWithModifier(String name, String key, String modifier)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#void-setkeywithmodifierstring-name-string-key-string-modifier)
-- [getKeyConflictContext(String name)]()
-- [setKeyConflictContext(String name, IKeyConflictContext keyConflictContext)]()
-- [getKeyConflictContextBuilder()]()
+- [getKeyConflictContext(String name)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#ikeyconflictcontext-getkeyconflictcontextstring-name)
+- [setKeyConflictContext(String name, IKeyConflictContext keyConflictContext)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#void-setkeyconflictcontextstring-name-ikeyconflictcontext-keyconflictcontext)
+- [getKeyConflictContextBuilder()](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#keyconflictcontextbuilder-getkeyconflictcontextbuilder)
 
 ### Examples:
 #### KeyMapping getKeyMapping(String name);
