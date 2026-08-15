@@ -4,6 +4,7 @@ Bindings can be used in any Events!
 
 # Available Bindings:
 - [KeyBind](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#keybind)
+- [KeyConflictContext](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#keyconflictcontext)
 
 # Bindings:
 ## KeyBind:
@@ -114,5 +115,35 @@ KeyBindExtendedEvents.modification(event => {
         // Logs the Key Modifier!
         console.log('Modifier: ' + modifier);
     });
+});
+```
+
+## KeyConflictContext
+Contains Default Key Conflict Contexts
+
+### Available Values:
+- UNIVERSAL
+- GUI
+- IN_GAME
+
+### Examples:
+#### UNIVERSAL;
+```
+KeyBindExtendedEvents.modification(event => {
+    event.setKeyConflictContext('key.drop', KeyConflictContext.UNIVERSAL);
+});
+```
+
+#### GUI;
+```
+KeyBindExtendedEvents.modification(event => {
+    event.setKeyConflictContext('key.swapOffhand', KeyConflictContext.GUI);
+});
+```
+
+#### IN_GAME;
+```
+KeyBindExtendedEvents.modification(event => {
+    event.setKeyConflictContext('key.sneak', KeyConflictContext.IN_GAME);
 });
 ```
