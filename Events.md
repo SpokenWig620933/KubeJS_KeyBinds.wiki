@@ -23,7 +23,7 @@ Used to modify KeyBinds!
 #### KeyMapping getKeyMapping(String name);
 ```
 KeyBindExtendedEvents.modification(event => {
-    // Retrieves KeyMapping for the Attack KeyBind and logs its Category!
+    // Retrieves KeyMapping for the Attack/Destroy KeyBind and logs its Category!
     console.log(event.getKeyMapping('key.attack').getCategory());
 });
 ```
@@ -31,7 +31,7 @@ KeyBindExtendedEvents.modification(event => {
 #### void hide(String name);
 ```
 KeyBindExtendedEvents.modification(event => {
-    // Hides the Command KeyBind from Controls, but does not clear its Assigned Key!
+    // Hides the Open Command KeyBind from Controls, but does not clear its Assigned Key!
     event.hide('key.command');
 });
 ```
