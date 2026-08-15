@@ -95,6 +95,36 @@ KeyBindExtendedEvents.modification(event => {
 });
 ```
 
+#### IKeyConflictContext getKeyConflictContext(String name);
+```
+KeyBindExtendedEvents.categories(event => {
+    event.getKeyMappingNames().forEach(keyMapping => {
+        if(event.getKeyConflictContext(keyMapping) == KeyConflictContext.UNIVERSAL) {
+            console.log('Universal Key: ' + keyMapping);
+        }
+    });
+});
+```
+
+#### void setKeyConflictContext(String name, IKeyConflictContext keyConflictContext);
+```
+KeyBindExtendedEvents.categories(event => {
+    event.setKeyConflictContext('key.sneak', KeyConflictContext.IN_GAME);
+});
+```
+
+#### KeyConflictContextBuilder getKeyConflictContextBuilder();
+```
+KeyBindExtendedEvents.categories(event => {
+    var builder = event.getKeyConflictContextBuilder();
+    
+    builder.setActive(() -> false);
+    builder.setConflicts(keyConflictContext -> false);
+
+    event.setKeyConflictContext('key.spectatorOutlines', builder.build());
+});
+```
+
 ## Categories:
 Used to modify KeyBind Categories!
 
@@ -128,35 +158,5 @@ KeyBindExtendedEvents.categories(event => {
         // Logs the Category!
         console.log('Categories in Order: ' + category);
     });
-});
-```
-
-#### IKeyConflictContext getKeyConflictContext(String name);
-```
-KeyBindExtendedEvents.categories(event => {
-    event.getKeyMappingNames().forEach(keyMapping => {
-        if(event.getKeyConflictContext(keyMapping) == KeyConflictContext.UNIVERSAL) {
-            console.log('Universal Key: ' + keyMapping);
-        }
-    });
-});
-```
-
-#### void setKeyConflictContext(String name, IKeyConflictContext keyConflictContext);
-```
-KeyBindExtendedEvents.categories(event => {
-    event.setKeyConflictContext('key.sneak', KeyConflictContext.IN_GAME);
-});
-```
-
-#### KeyConflictContextBuilder getKeyConflictContextBuilder();
-```
-KeyBindExtendedEvents.categories(event => {
-    var builder = event.getKeyConflictContextBuilder();
-    
-    builder.setActive(() -> false);
-    builder.setConflicts(keyConflictContext -> false);
-
-    event.setKeyConflictContext('key.spectatorOutlines', builder.build());
 });
 ```
