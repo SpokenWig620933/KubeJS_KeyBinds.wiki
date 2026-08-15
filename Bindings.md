@@ -1,7 +1,7 @@
 Used to expose Utils to use during Events.
 
 # Available Bindings:
-- [KeyBind](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#Bindings)
+- [KeyBind](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#keybind)
 
 # Bindings:
 ## KeyBind:
