@@ -18,6 +18,9 @@ Used to modify KeyBinds!
 - [setDefaultKeyWithModifier(String name, String key, String modifier)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#void-setdefaultkeywithmodifierstring-name-string-key-string-modifier)
 - [setKey(String name, String key)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#void-setkeystring-name-string-key)
 - [setKeyWithModifier(String name, String key, String modifier)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events#void-setkeywithmodifierstring-name-string-key-string-modifier)
+- [getKeyConflictContext(String name)]()
+- [setKeyConflictContext(String name, IKeyConflictContext keyConflictContext)]()
+- [getKeyConflictContextBuilder()]()
 
 ### Examples:
 #### KeyMapping getKeyMapping(String name);
@@ -125,5 +128,35 @@ KeyBindExtendedEvents.categories(event => {
         // Logs the Category!
         console.log('Categories in Order: ' + category);
     });
+});
+```
+
+#### IKeyConflictContext getKeyConflictContext(String name);
+```
+KeyBindExtendedEvents.categories(event => {
+    event.getKeyMappingNames().forEach(keyMapping => {
+        if(event.getKeyConflictContext(keyMapping) == KeyConflictContext.UNIVERSAL) {
+            console.log('Universal Key: ' + keyMapping);
+        }
+    });
+});
+```
+
+#### void setKeyConflictContext(String name, IKeyConflictContext keyConflictContext);
+```
+KeyBindExtendedEvents.categories(event => {
+    event.setKeyConflictContext('key.sneak', KeyConflictContext.IN_GAME);
+});
+```
+
+#### KeyConflictContextBuilder getKeyConflictContextBuilder();
+```
+KeyBindExtendedEvents.categories(event => {
+    var builder = event.getKeyConflictContextBuilder();
+    
+    builder.setActive(() -> false);
+    builder.setConflicts(keyConflictContext -> false);
+
+    event.setKeyConflictContext('key.spectatorOutlines', builder.build());
 });
 ```
