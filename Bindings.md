@@ -10,15 +10,15 @@ Bindings can be used in any Events!
 A Utility Class for Events.
 
 ### Available Methods:
-- [isOptionsSaved]()
-- [getKeyMappings]()
-- [getAvailableKeyMappings]()
-- [getKeyMapping]()
-- [getKeyMappingNames]()
-- [getKeyMappingCategories]()
-- [getKeys]()
-- [getKeyNames]()
-- [getKeyModifiers]()
+- [isOptionsSaved](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#boolean-isoptionssaved)
+- [getKeyMappings](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#listkeymapping-getkeymappings)
+- [getAvailableKeyMappings](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#listkeymapping-getavailablekeymappings)
+- [getKeyMapping](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#keymapping-getkeymappingstring-name)
+- [getKeyMappingNames](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#liststring-getkeymappingnames)
+- [getKeyMappingCategories](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#liststring-getkeymappingcategories)
+- [getKeys](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#mapstring-integer-getkeys)
+- [getKeyNames](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#liststring-getkeynames)
+- [getKeyModifiers](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#liststring-getkeymodifiers)
 
 ### Examples:
 #### boolean isOptionsSaved();
