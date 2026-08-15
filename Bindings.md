@@ -122,9 +122,9 @@ KeyBindExtendedEvents.modification(event => {
 Contains Default Key Conflict Contexts
 
 ### Available Values:
-- UNIVERSAL
-- GUI
-- IN_GAME
+- [UNIVERSAL](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#universal)
+- [GUI](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#gui)
+- [IN_GAME](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Bindings#in_game)
 
 ### Examples:
 #### UNIVERSAL;
