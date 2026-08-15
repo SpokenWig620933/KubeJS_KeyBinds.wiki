@@ -1,5 +1,41 @@
 Events are how KubeJS runs everything.
 
-## Available Events:
-- [MODIFICATION](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events-%E2%80%90-Modification) \> [KeyBindExtendedEvents.modification](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events-%E2%80%90-Modification)
-- [CATEGORIES](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events-%E2%80%90-Categories) \> [KeyBindExtendedEvents.categories](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events-%E2%80%90-Categories)
+# Available Events:
+- [MODIFICATION](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#modification) \> KeyBindExtendedEvents.modification
+- [CATEGORIES](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#categories) \> KeyBindExtendedEvents.categories
+
+# Events:
+## Categories:
+Used to modify KeyBind Categories!
+
+### Available Methods:
+- [setDisplayIndex(String name, int index)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#void-setdisplayindexstring-name-int-index);
+- [removeCategory(String name)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#void-removecategorystring-name);
+- [getCategoriesInOrder()](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#list-getcategoriesinorder);
+
+### Examples:
+#### void setDisplayIndex(String name, int index);
+```
+KeyBindExtendedEvents.categories(event => {
+    // Moves the Creative KeyBind Category to the top!
+    event.setDisplayIndex('key.categories.creative', 0);
+});
+```
+
+#### void removeCategory(String name);
+```
+KeyBindExtendedEvents.categories(event => {
+    // Removed the category by removing ALL KeyBinds using it!
+    event.removeCategory('key.categories.creative');
+});
+```
+
+#### List\<String\> getCategoriesInOrder();
+```
+KeyBindExtendedEvents.categories(event => {
+    // Returns a List<String> of all sorted categories in the order they will be sorted in!
+    event.getCategoriesInOrder().forEach(category => {
+        console.log('Categories in Order: ' + category);
+    });
+});
+```
