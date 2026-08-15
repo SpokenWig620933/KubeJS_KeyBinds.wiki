@@ -11,7 +11,7 @@ Used to modify KeyBind Categories!
 ### Available Methods:
 - [setDisplayIndex(String name, int index)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#void-setdisplayindexstring-name-int-index);
 - [removeCategory(String name)](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#void-removecategorystring-name);
-- [getCategoriesInOrder()](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#list-getcategoriesinorder);
+- [getCategoriesInOrder()](https://github.com/SpokenWig620933/KubeJS_KeyBinds/wiki/Events/#liststring-getcategoriesinorder);
 
 ### Examples:
 #### void setDisplayIndex(String name, int index);
